@@ -1,0 +1,179 @@
+{
+  "creds": [],
+  "profiles": [
+    {
+      "id": "demo-ayse",
+      "name": "Ayşe Yılmaz",
+      "email": "ayse@ornek.tr",
+      "avatar": "🌿",
+      "bio": "Türk edebiyatı ve mimari tarih okumayı seviyorum. Kadıköy sakinlerinden.",
+      "created_at": "2026-11-19T21:10:19.641Z"
+    },
+    {
+      "id": "demo-mehmet",
+      "name": "Mehmet Demir",
+      "email": "mehmet@ornek.tr",
+      "avatar": "☕",
+      "bio": "Sabah kahvesi eşliğinde roman ve deneme okurluğu.",
+      "created_at": "2026-11-24T21:10:19.641Z"
+    },
+    {
+      "id": "demo-zeynep",
+      "name": "Zeynep Kaya",
+      "email": "zeynep@ornek.tr",
+      "avatar": "📖",
+      "bio": "Öykü, gezi yazıları ve çağdaş klasikler peşinde.",
+      "created_at": "2026-11-29T21:10:19.641Z"
+    }
+  ],
+  "servers": [
+    {
+      "id": "demo-server-mahalle",
+      "name": "Mahalle Kitaplığı",
+      "descr": "Komşular ve dostlar arasında klasik ve çağdaş kitap paylaşımı. Kahveyi al, rafı karıştır.",
+      "icon": "🏡",
+      "code": "KITAP-8492",
+      "owner": "demo-ayse",
+      "anyone_add": true,
+      "created_at": "2026-11-19T21:10:19.641Z"
+    }
+  ],
+  "members": [
+    {
+      "server_id": "demo-server-mahalle",
+      "user_id": "demo-ayse",
+      "joined_at": "2026-11-19T21:10:19.641Z"
+    },
+    {
+      "server_id": "demo-server-mahalle",
+      "user_id": "demo-mehmet",
+      "joined_at": "2026-11-24T21:10:19.641Z"
+    },
+    {
+      "server_id": "demo-server-mahalle",
+      "user_id": "demo-zeynep",
+      "joined_at": "2026-11-29T21:10:19.641Z"
+    }
+  ],
+  "books": [
+    {
+      "id": "demo-book-madonna",
+      "server_id": "demo-server-mahalle",
+      "owner": "demo-ayse",
+      "title": "Kürk Mantolu Madonna",
+      "author": "Sabahattin Ali",
+      "category": "Roman",
+      "pages": 160,
+      "descr": "Raif Efendi’nin iç dünyasını ve Berlin’de Maria Puder ile kesişen unutulmaz hikayesini anlatan başyapıt.",
+      "cover": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22400%22%20viewBox%3D%220%200%20280%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22280%22%20height%3D%22400%22%20fill%3D%22%237c4335%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2216%22%20height%3D%22400%22%20fill%3D%22%2352281e%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2234%22%20y%3D%2234%22%20width%3D%22218%22%20height%3D%22332%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.32%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22143%22%20cy%3D%22148%22%20r%3D%2234%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M127%20148h32M143%20132v32%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2218%22%20font-weight%3D%22bold%22%3EK%C3%BCrk%20Mantolu%20Madonna%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22274%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20fill-opacity%3D%220.82%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2212%22%20letter-spacing%3D%221%22%3ESabahattin%20Ali%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "cond": "Çok İyi",
+      "status": "Ödünç Verildi",
+      "created_at": "2026-12-01T21:10:19.641Z"
+    },
+    {
+      "id": "demo-book-saatler",
+      "server_id": "demo-server-mahalle",
+      "owner": "demo-mehmet",
+      "title": "Saatleri Ayarlama Enstitüsü",
+      "author": "Ahmet Hamdi Tanpınar",
+      "category": "Roman",
+      "pages": 382,
+      "descr": "Hayri İrdal’ın anıları üzerinden Doğu ile Batı arasında salınan toplumun zarif bir hicvi.",
+      "cover": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22400%22%20viewBox%3D%220%200%20280%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22280%22%20height%3D%22400%22%20fill%3D%22%2348604b%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2216%22%20height%3D%22400%22%20fill%3D%22%23314434%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2234%22%20y%3D%2234%22%20width%3D%22218%22%20height%3D%22332%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.32%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22143%22%20cy%3D%22148%22%20r%3D%2234%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M127%20148h32M143%20132v32%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2218%22%20font-weight%3D%22bold%22%3ESaatleri%20Ayarlama%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22274%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20fill-opacity%3D%220.82%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2212%22%20letter-spacing%3D%221%22%3EA.%20H.%20Tanp%C4%B1nar%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "cond": "Yeni",
+      "status": "Müsait",
+      "created_at": "2026-12-08T21:10:19.641Z"
+    },
+    {
+      "id": "demo-book-memed",
+      "server_id": "demo-server-mahalle",
+      "owner": "demo-zeynep",
+      "title": "İnce Memed",
+      "author": "Yaşar Kemal",
+      "category": "Roman",
+      "pages": 436,
+      "descr": "Çukurova ve Toroslar’ın eşsiz doğasında adalet arayan genç Memed’in destansı yolculuğu.",
+      "cover": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22280%22%20height%3D%22400%22%20viewBox%3D%220%200%20280%20400%22%3E%0A%20%20%20%20%3Crect%20width%3D%22280%22%20height%3D%22400%22%20fill%3D%22%2356473a%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%2216%22%20height%3D%22400%22%20fill%3D%22%233a2f26%22%20opacity%3D%220.9%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2234%22%20y%3D%2234%22%20width%3D%22218%22%20height%3D%22332%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.32%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22143%22%20cy%3D%22148%22%20r%3D%2234%22%20fill%3D%22none%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Cpath%20d%3D%22M127%20148h32M143%20132v32%22%20stroke%3D%22%23fffdf7%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%221.5%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22236%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20font-family%3D%22Georgia%2C%20serif%22%20font-size%3D%2218%22%20font-weight%3D%22bold%22%3E%C4%B0nce%20Memed%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22143%22%20y%3D%22274%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fffdf7%22%20fill-opacity%3D%220.82%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-size%3D%2212%22%20letter-spacing%3D%221%22%3EYa%C5%9Far%20Kemal%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E",
+      "cond": "Hafif Yıpranmış",
+      "status": "Müsait",
+      "created_at": "2026-12-15T21:10:19.641Z"
+    }
+  ],
+  "loans": [
+    {
+      "id": "demo-loan-active",
+      "server_id": "demo-server-mahalle",
+      "book_id": "demo-book-madonna",
+      "owner_id": "demo-ayse",
+      "borrower_id": "demo-mehmet",
+      "due": "2026-12-31",
+      "created_at": "2026-12-17T21:10:19.641Z",
+      "returned_at": null
+    },
+    {
+      "id": "demo-loan-completed",
+      "server_id": "demo-server-mahalle",
+      "book_id": "demo-book-saatler",
+      "owner_id": "demo-mehmet",
+      "borrower_id": "demo-ayse",
+      "due": "2026-12-19",
+      "created_at": "2026-12-09T21:10:19.641Z",
+      "returned_at": "2026-12-18T21:10:19.641Z"
+    }
+  ],
+  "queue": [
+    {
+      "id": "demo-queue-1",
+      "server_id": "demo-server-mahalle",
+      "book_id": "demo-book-madonna",
+      "user_id": "demo-zeynep",
+      "created_at": "2026-12-26T21:10:19.641Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "demo-msg-1",
+      "server_id": "demo-server-mahalle",
+      "sender_id": "demo-mehmet",
+      "receiver_id": "demo-ayse",
+      "body": "Merhaba Ayşe, Kürk Mantolu Madonna’yı neredeyse bitirdim. Cuma akşamı kahve eşliğinde teslim edebilirim!",
+      "read_at": null,
+      "created_at": "2026-12-29T18:10:19.641Z"
+    }
+  ],
+  "wishes": [
+    {
+      "id": "demo-wish-1",
+      "server_id": "demo-server-mahalle",
+      "user_id": "demo-zeynep",
+      "title": "Tutunamayanlar",
+      "author": "Oğuz Atay",
+      "note": "Kış tatilinde okumak istiyorum, elinde olan varsa ödünç alabilir miyim?",
+      "created_at": "2026-12-27T21:10:19.641Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "demo-review-1",
+      "server_id": "demo-server-mahalle",
+      "book_id": "demo-book-saatler",
+      "user_id": "demo-ayse",
+      "rating": 5,
+      "comment": "Her okunuşta yeni bir ayrıntı keşfedilen, tertemiz muhafaza edilmiş bir baskıydı. Teşekkürler Mehmet!",
+      "created_at": "2026-12-19T21:10:19.641Z",
+      "updated_at": "2026-12-19T21:10:19.641Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "demo-notif-queue",
+      "server_id": "demo-server-mahalle",
+      "user_id": "demo-ayse",
+      "kind": "queue",
+      "title": "Sıraya yeni katılım",
+      "body": "Zeynep Kaya, \"Kürk Mantolu Madonna\" kitabı için sıraya girdi.",
+      "read_at": null,
+      "created_at": "2026-12-26T21:10:19.641Z"
+    }
+  ]
+}

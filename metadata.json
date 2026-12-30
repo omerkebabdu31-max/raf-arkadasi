@@ -1,0 +1,6 @@
+{
+  "name": "Lodos Atölye",
+  "description": "İstanbul merkezli dijital tasarım, marka kimliği ve web geliştirme stüdyosu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
